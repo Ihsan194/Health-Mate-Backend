@@ -1,0 +1,10 @@
+{"level":"info","message":"Server started on port 5000","timestamp":"2025-10-30T12:07:10.183Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-10-30T12:07:11.492Z"}
+{"level":"info","message":"Server started on port 5000","timestamp":"2025-11-01T08:00:42.872Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-11-01T08:00:46.132Z"}
+{"level":"info","message":"Server started on port 5000","timestamp":"2025-11-01T08:41:24.986Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-11-01T08:41:26.309Z"}
+{"level":"warn","message":"Gemini endpoint or API key missing - returning mock result","timestamp":"2025-11-01T08:42:27.947Z"}
+{"level":"warn","message":"Gemini endpoint or API key missing - returning mock result","timestamp":"2025-11-01T10:40:32.917Z"}
+{"level":"info","message":"Server started on port 5000","timestamp":"2025-11-02T09:50:42.964Z"}
+{"level":"info","message":"MongoDB connected","timestamp":"2025-11-02T09:50:45.409Z"}
